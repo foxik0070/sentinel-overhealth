@@ -1,0 +1,32 @@
+# SSH klic - nikdy nekomitovatr
+conf/id_ed25519
+
+# Docasne soubory orchestratoru
+.collect_tmp/
+resume.sh
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logy
+*.log
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# Internal dev files
+CLAUDE.md
+todo.md
+resume.sh
+chyby.md
+.claude/
+
+# SSH keys and secrets
+conf/
+*.key
+*.pem

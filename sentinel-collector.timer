@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Sentinel Data Collector every 55 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=55min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target
