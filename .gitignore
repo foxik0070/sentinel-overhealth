@@ -1,0 +1,34 @@
+# SSH key - never commit
+conf/id_ed25519
+
+# Temporary files of the orchestrator
+.collect_tmp/
+resume.sh
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# Internal dev files
+CLAUDE.md
+todo.md
+resume.sh
+chyby.md
+.claude/
+
+# SSH keys and secrets
+conf/
+*.key
+*.pem
+__pycache__/
+*.pyc
