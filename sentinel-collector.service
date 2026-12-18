@@ -1,0 +1,9 @@
+[Unit]
+Description=Sentinel Data Collector Service
+After=network.target
+
+[Service]
+Type=oneshot
+User=foxik
+Group=foxik
+ExecStart=/opt/sentinel-overhealth/sentinel_orchestrator.py -c
